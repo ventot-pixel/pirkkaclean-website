@@ -7,9 +7,14 @@
     <meta name="description" content="Ota yhteyttä PirkkaCleaniin. Tarjoamme maksuttoman käynnin tiloihinne ja rehelliset suositukset puhtaanapitoon.">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="contact.css">
 </head>
-<body class="contact-page">
+<body>
+    <div class="background-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
     <nav class="glass-nav">
         <a href="index.html" class="logo">
             <span class="logo-text">
@@ -26,114 +31,183 @@
         <div class="nav-actions">
             <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Avaa valikko"><span></span><span></span><span></span></button>
             <button class="lang-toggle" id="lang-btn" type="button">EN</button>
-            <a href="yhteystiedot.html" class="cta-btn" aria-current="page" data-i18n="nav_contact">Ota yhteyttä</a>
+            <a href="yhteystiedot.html" class="cta-btn" data-i18n="nav_contact">Ota yhteyttä</a>
         </div>
     </nav>
 
-    <main class="contact-main">
-        <header class="contact-intro">
-            <h1 data-i18n="contact_hero_title">Ota yhteyttä</h1>
-            <p data-i18n="contact_hero_desc">Pyydä tarjous tai sovi maksuton käynti. Tutustumme tiloihinne ja arvioimme siivoustarpeen ilman sitoumuksia.</p>
-            <a href="#yhteydenotto" class="contact-visit" data-i18n="contact_visit">Varaa maksuton käynti</a>
-        </header>
+    <div class="page-sections">
 
-        <div class="contact-layout">
-            <section id="yhteydenotto" aria-labelledby="contact-form-heading">
-                <h2 id="contact-form-heading" data-i18n="form_title">Lähetä viesti</h2>
+        <!-- Hero / Trust Section -->
+        <section class="contact-hero animate-up">
+            <div class="contact-hero-inner">
+                <h1 class="section-title" data-i18n="contact_hero_title">
+                    Tutustutaan ensin —<br>
+                    <span class="gradient-text">maksutta.</span>
+                </h1>
+                <p class="contact-hero-desc" data-i18n="contact_hero_desc">
+                    Tulemme mielellämme tiloihinne tutustumaan ilman sitoumuksia. Kartoitamme yhdessä todellisen tarpeen ja annamme rehellisen arvion — emme myy mitään mitä ette oikeasti tarvitse. Tavoitteemme on löytää ratkaisu, jolla tilanne pysyy puhtaana ja helppohoitoisena pitkällä tähtäimellä.
+                </p>
+                <p class="contact-hero-desc" data-i18n="contact_hero_desc2" style="margin-top:1rem; font-style: italic; color: var(--pirkka-blue);">
+                    "Yli 15 vuoden kokemus opettaa, että paras siivousratkaisu on se, jonka asiakas itse haluaa jatkaa."
+                </p>
+                <div class="contact-quick-actions">
+                    <a href="#yhteydenotto" class="primary-btn pulse-hover contact-cta-btn" data-i18n="contact_cta">Varaa maksuton käynti →</a>
+                    <a href="https://wa.me/358103200730" class="contact-whatsapp-link" target="_blank" rel="noreferrer">WhatsApp 010 3200 730</a>
+                    <a href="mailto:kristiinaheritty@pirkkaclean.fi" class="contact-email-link">kristiinaheritty@pirkkaclean.fi</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Free Visit Promise -->
+        <section class="contact-promise animate-up">
+            <div class="promise-grid">
+                <div class="promise-card">
+                    <div class="promise-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--pirkka-blue)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="promise1_title">Maksuton tilakartoitus</h3>
+                    <p data-i18n="promise1_desc">Käymme paikan päällä tutustumassa tiloihinne — ilman kustannuksia tai sitoumuksia.</p>
+                </div>
+                <div class="promise-card">
+                    <div class="promise-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--pirkka-red)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="promise2_title">Vain mitä oikeasti tarvitset</h3>
+                    <p data-i18n="promise2_desc">Suosittelemme ainoastaan sen, mikä on tarpeellista. Ei turhia palveluja — vain aitoa arvoa.</p>
+                </div>
+                <div class="promise-card">
+                    <div class="promise-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--pirkka-green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="promise3_title">Henkilökohtainen palvelu</h3>
+                    <p data-i18n="promise3_desc">Omat yhteyshenkilöt — tunnet aina kenen kanssa asioit. Ei puhelinjonoja, ei byrokratiaa.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section class="contact-team animate-up">
+            <h2 class="section-title text-center" data-i18n="team_title">Ota suoraan yhteyttä</h2>
+            <p class="section-desc text-center" style="margin-bottom: 3rem;" data-i18n="team_desc">Meidät tavoittaa helposti — soita, laita sähköpostia tai pyydä tarjous.</p>
+
+            <div class="team-cards">
+
+                <div class="team-card">
+                    <div class="team-photo-wrap">
+                        <img src="images/kari-jaaskelainen.jpg" width="1024" height="1024" loading="lazy" decoding="async" alt="Kari Jääskeläinen" class="team-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <div class="team-photo-placeholder" style="display:none">KJ</div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Kari Jääskeläinen</h3>
+                        <p class="team-title" data-i18n="kari_title">Toimitusjohtaja</p>
+                        <div class="team-contacts">
+                            <a href="tel:+358407677658" class="team-contact-link">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.6 3.4 2 2 0 0 1 3.58 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6 6l.92-1.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 15.5z"></path>
+                                </svg>
+                                +358 40 767 7658
+                            </a>
+                            <a href="mailto:kari.jaaskelainen@pirkkaclean.fi" class="team-contact-link">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                                kari.jääskeläinen@pirkkaclean.fi
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-photo-wrap">
+                        <img src="images/kristiina-heritty.jpeg" width="1024" height="1024" loading="lazy" decoding="async" alt="Kristiina Heritty" class="team-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <div class="team-photo-placeholder" style="display:none">KH</div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Kristiina Heritty</h3>
+                        <p class="team-title" data-i18n="kristiina_title">Palvelupäällikkö</p>
+                        <div class="team-contacts">
+                            <a href="tel:+358503605311" class="team-contact-link">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.6 3.4 2 2 0 0 1 3.58 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6 6l.92-1.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 15.5z"></path>
+                                </svg>
+                                +358 50 360 5311
+                            </a>
+                            <a href="mailto:kristiina.heritty@pirkkaclean.fi" class="team-contact-link">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                                kristiina.heritty@pirkkaclean.fi
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section class="contact-form-section animate-up" id="yhteydenotto">
+            <div class="contact-form-wrap">
+                <h2 class="section-title text-center" data-i18n="form_title">Lähetä viesti</h2>
+                <p class="section-desc text-center" style="margin-bottom: 2rem;" data-i18n="form_desc">Täytä lomake ja palaamme asiaan mahdollisimman pian.</p>
                 <form class="contact-form" data-speed-to-lead data-source="contact-page" data-success="Kiitos! Saimme viestisi ja lähetimme sinulle vahvistuksen." data-error="Lähetys epäonnistui. Voit ottaa yhteyttä WhatsAppilla tai sähköpostitse.">
                     <div class="form-row">
                         <div class="form-group">
                             <label for="contact-name" data-i18n="form_name">Nimi</label>
-                            <input id="contact-name" name="name" type="text" autocomplete="name" required>
+                            <input id="contact-name" name="name" type="text" placeholder="Etunimi Sukunimi" autocomplete="name" required>
                         </div>
                         <div class="form-group">
                             <label for="contact-company" data-i18n="form_company">Yritys</label>
-                            <input id="contact-company" name="company" type="text" autocomplete="organization">
+                            <input id="contact-company" name="company" type="text" placeholder="Yrityksen nimi" autocomplete="organization">
                         </div>
                     </div>
                     <div class="form-row">
                         <div class="form-group">
                             <label for="contact-email" data-i18n="form_email">Sähköposti</label>
-                            <input id="contact-email" name="email" type="email" autocomplete="email" required>
+                            <input id="contact-email" name="email" type="email" placeholder="sinun@email.fi" autocomplete="email" required>
                         </div>
                         <div class="form-group">
                             <label for="contact-phone" data-i18n="form_phone">Puhelinnumero</label>
-                            <input id="contact-phone" name="phone" type="tel" autocomplete="tel">
+                            <input id="contact-phone" name="phone" type="tel" placeholder="+358 XX XXX XXXX" autocomplete="tel">
                         </div>
                     </div>
                     <div class="form-group">
-                        <label for="contact-service" data-i18n="form_service">Palvelu</label>
-                        <select data-native-select id="contact-service" name="service" required>
-                            <option value="" data-i18n="form_select_service">Valitse palvelu</option>
-                            <option value="Kotisiivous" data-i18n="form_home_service">Kotisiivous</option>
-                            <option value="Yrityssiivous" data-i18n="form_business_service">Yrityssiivous</option>
-                            <option value="Taloyhtiösiivous" data-i18n="form_housing_service">Taloyhtiösiivous</option>
-                            <option value="Erikoissiivous" data-i18n="form_special_service">Erikoissiivous</option>
-                            <option value="Muu yhteydenotto" data-i18n="form_other_service">Muu yhteydenotto</option>
+                        <label for="contact-service">Palvelu</label>
+                        <select id="contact-service" name="service" required>
+                            <option value="">Valitse palvelu</option>
+                            <option value="Kotisiivous">Kotisiivous</option>
+                            <option value="Yrityssiivous">Yrityssiivous</option>
+                            <option value="Taloyhtiösiivous">Taloyhtiösiivous</option>
+                            <option value="Erikoissiivous">Erikoissiivous</option>
+                            <option value="Muu yhteydenotto">Muu yhteydenotto</option>
                         </select>
                     </div>
                     <div class="form-group">
                         <label for="contact-message" data-i18n="form_message">Viesti</label>
-                        <textarea id="contact-message" name="message" rows="5" required></textarea>
+                        <textarea id="contact-message" name="message" rows="5" placeholder="Kerro meille tarpeistanne..." required></textarea>
                     </div>
                     <input name="website" class="stl-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
-                    <button type="submit" class="contact-send" data-i18n="form_submit">Lähetä viesti</button>
-                    <p class="contact-form-note" data-i18n="form_consent">Lähettämällä lomakkeen annat luvan ottaa yhteyttä viestiisi liittyen.</p>
-                    <p class="form-success" data-stl-status role="status"></p>
+                    <button type="submit" class="contact-cta-btn" style="border:none;width:100%;justify-content:center;display:flex;" data-i18n="form_submit">Lähetä viesti →</button>
+                    <p class="contact-form-note">Lähettämällä lomakkeen annat luvan ottaa yhteyttä viestiisi liittyen.</p>
+                    <p class="form-success" data-stl-status></p>
                 </form>
-            </section>
+            </div>
+        </section>
 
-            <section aria-labelledby="contact-details-heading">
-                <h2 id="contact-details-heading">PirkkaClean Oy</h2>
-                <address class="contact-office">
-                    <a href="https://maps.google.com/?q=Kursonkatu+2,+33840+Tampere">Kursonkatu 2, 33840 Tampere</a>
-                    <div class="contact-channels">
-                        <a href="tel:+358103200730">010 3200 730</a>
-                        <a href="https://wa.me/358103200730" target="_blank" rel="noreferrer">WhatsApp</a>
-                    </div>
-                </address>
-                <div class="contact-directory">
 
-                    <div class="contact-person">
-                        <div class="contact-portrait">
-                            <img src="images/kari-jaaskelainen.jpg" width="1024" height="1024" loading="lazy" decoding="async" alt="">
-                        </div>
-                        <div class="contact-person-details">
-                            <h3>Kari Jääskeläinen</h3>
-                            <p data-i18n="kari_title">Toimitusjohtaja</p>
-                            <div class="contact-person-links">
-                                <a href="tel:+358407677658">
-                                    +358 40 767 7658
-                                </a>
-                                <a href="mailto:kari.jaaskelainen@pirkkaclean.fi">
-                                    kari.jääskeläinen@pirkkaclean.fi
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="contact-person">
-                        <div class="contact-portrait">
-                            <img src="images/kristiina-heritty.jpeg" width="1024" height="1024" loading="lazy" decoding="async" alt="">
-                        </div>
-                        <div class="contact-person-details">
-                            <h3>Kristiina Heritty</h3>
-                            <p data-i18n="kristiina_title">Palvelupäällikkö</p>
-                            <div class="contact-person-links">
-                                <a href="tel:+358503605311">
-                                    +358 50 360 5311
-                                </a>
-                                <a href="mailto:kristiina.heritty@pirkkaclean.fi">
-                                    kristiina.heritty@pirkkaclean.fi
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </section>
-        </div>
-    </main>
+    </div>
 
     <footer class="site-footer">
         <div class="footer-grid">
@@ -171,6 +245,8 @@
         </div>
     </footer>
 
-    <script src="script.js?v=contact-refresh" defer></script>
+    <a class="whatsapp-float" href="https://wa.me/358103200730" target="_blank" rel="noreferrer" aria-label="Avaa WhatsApp-keskustelu PirkkaCleanin kanssa">WhatsApp</a>
+
+    <script src="script.js" defer></script>
 </body>
 </html>
