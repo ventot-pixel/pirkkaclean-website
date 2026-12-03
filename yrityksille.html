@@ -7,7 +7,7 @@
     <meta name="description" content="Tamperelainen PirkkaClean on hyvällä tavalla vanhanaikainen siivousyritys. Näemme vähän enemmän vaivaa parhaan työnjäljen eteen.">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css?v=white-header">
-    <link rel="stylesheet" href="service-landing.css?v=business-premises">
+    <link rel="stylesheet" href="service-landing.css?v=business-cards">
 </head>
 <body class="service-page service-business">
     <div class="background-elements">
@@ -64,33 +64,68 @@
 
         <section class="business-premises" id="palvelut" aria-labelledby="business-premises-title">
             <h2 id="business-premises-title" data-i18n="business_premises_title">Siivouspalvelut eri tiloihin</h2>
-            <ul class="business-premises-grid" role="list">
-                <li class="business-premises-card">
-                    <h3 data-i18n="business_premises_offices_title">Toimistot</h3>
-                    <p data-i18n="business_premises_offices_desc">Työtilojen, neuvotteluhuoneiden ja yhteisten tilojen säännöllinen siivous.</p>
-                </li>
-                <li class="business-premises-card">
-                    <h3 data-i18n="business_premises_industrial_title">Teollisuustilat</h3>
-                    <p data-i18n="business_premises_industrial_desc">Siivous sovitetaan tilojen käyttöön ja tuotannon aikatauluihin.</p>
-                </li>
-                <li class="business-premises-card">
-                    <h3 data-i18n="business_premises_restaurants_title">Ravintolat ja kahvilat</h3>
-                    <p data-i18n="business_premises_restaurants_desc">Asiakastilojen siivous ravintolan tai kahvilan aukioloaikojen mukaan.</p>
-                </li>
-                <li class="business-premises-card">
-                    <h3 data-i18n="business_premises_retail_title">Myymälät</h3>
-                    <p data-i18n="business_premises_retail_desc">Myyntitilojen ja sisäänkäyntien siivous myymälän aukioloaikoihin sovittaen.</p>
-                </li>
-                <li class="business-premises-card">
-                    <h3 data-i18n="business_premises_sports_title">Liikuntatilat</h3>
-                    <p data-i18n="business_premises_sports_desc">Kuntosalien, liikuntasalien sekä puku- ja pesutilojen siivous.</p>
-                </li>
-                <li class="business-premises-card">
-                    <h3 data-i18n="business_premises_stadiums_title">Stadionit</h3>
-                    <p data-i18n="business_premises_stadiums_desc">Katsomoiden ja yleisötilojen siivous tapahtumien aikataulujen mukaan.</p>
-                </li>
-            </ul>
-            <a class="service-primary-action" href="yhteystiedot.html#yhteydenotto" data-i18n="business_hero_cta">Pyydä siivoussuunnitelma</a>
+            <div class="business-premises-grid">
+                <article class="business-premises-card" aria-labelledby="offices-heading">
+                    <img class="business-premises-image" src="images/business-cleaning.jpg" width="1200" height="801" loading="lazy" decoding="async" alt="">
+                    <div class="business-premises-copy">
+                        <p class="business-premises-category" data-i18n="business_premises_offices_title">Toimistot</p>
+                        <h3 id="offices-heading" data-i18n="business_premises_offices_headline">Toimisto valmiina työpäivään</h3>
+                        <p class="business-premises-desc" data-i18n="business_premises_offices_desc">Siivoamme työpisteet, neuvotteluhuoneet, taukotilat ja wc-tilat sovitun työohjeen mukaan. Käyntiajat sovitetaan toimiston käyttöön, ja vilkkaimmille tiloille voidaan sopia tiheämpi siivous.</p>
+                        <a class="service-primary-action" href="yhteystiedot.html#yhteydenotto" data-i18n="business_premises_quote">Pyydä tarjous</a>
+                    </div>
+                </article>
+
+                <article class="business-premises-card" aria-labelledby="industrial-heading">
+                    <img class="business-premises-image" src="images/business-industrial.webp" width="1200" height="800" loading="lazy" decoding="async" alt="">
+                    <div class="business-premises-copy">
+                        <p class="business-premises-category" data-i18n="business_premises_industrial_title">Teollisuustilat</p>
+                        <h3 id="industrial-heading" data-i18n="business_premises_industrial_headline">Siivous tuotannon rytmissä</h3>
+                        <p class="business-premises-desc" data-i18n="business_premises_industrial_desc">Suunnittelemme tuotanto- ja kulkutilojen sekä tauko- ja sosiaalitilojen siivouksen kohteen mukaan. Käymme etukäteen läpi työalueet, kulkureitit ja sopivat siivousajat.</p>
+                        <a class="service-primary-action" href="yhteystiedot.html#yhteydenotto" data-i18n="business_premises_quote">Pyydä tarjous</a>
+                    </div>
+                </article>
+
+                <article class="business-premises-card" aria-labelledby="restaurants-heading">
+                    <img class="business-premises-image" src="images/business-restaurants.webp" width="1200" height="800" loading="lazy" decoding="async" alt="">
+                    <div class="business-premises-copy">
+                        <p class="business-premises-category" data-i18n="business_premises_restaurants_title">Ravintolat ja kahvilat</p>
+                        <h3 id="restaurants-heading" data-i18n="business_premises_restaurants_headline">Siistit asiakastilat päivän alusta asti</h3>
+                        <p class="business-premises-desc" data-i18n="business_premises_restaurants_desc">Huolehdimme salin lattioista, sisäänkäynnistä ja asiakas-wc-tiloista sovitussa laajuudessa. Ajoitamme siivouksen aukioloaikojen mukaan, jotta asiakastilat ovat valmiina ovien avautuessa.</p>
+                        <a class="service-primary-action" href="yhteystiedot.html#yhteydenotto" data-i18n="business_premises_quote">Pyydä tarjous</a>
+                    </div>
+                </article>
+
+                <article class="business-premises-card" aria-labelledby="retail-heading">
+                    <img class="business-premises-image" src="images/business-retail.webp" width="1200" height="800" loading="lazy" decoding="async" alt="">
+                    <div class="business-premises-copy">
+                        <p class="business-premises-category" data-i18n="business_premises_retail_title">Myymälät</p>
+                        <h3 id="retail-heading" data-i18n="business_premises_retail_headline">Siisti myymälä myös vilkkaimpina päivinä</h3>
+                        <p class="business-premises-desc" data-i18n="business_premises_retail_desc">Siivoamme myyntitilat, sisäänkäynnit ja sovitut henkilöstötilat. Käyntiajat ja siivoustiheys sovitetaan myymälän aukioloaikoihin, asiakasvirtoihin ja sesonkeihin.</p>
+                        <a class="service-primary-action" href="yhteystiedot.html#yhteydenotto" data-i18n="business_premises_quote">Pyydä tarjous</a>
+                    </div>
+                </article>
+
+                <article class="business-premises-card" aria-labelledby="sports-heading">
+                    <img class="business-premises-image" src="images/business-sports.webp" width="1200" height="800" loading="lazy" decoding="async" alt="">
+                    <div class="business-premises-copy">
+                        <p class="business-premises-category" data-i18n="business_premises_sports_title">Liikuntatilat</p>
+                        <h3 id="sports-heading" data-i18n="business_premises_sports_headline">Harjoittelu- ja pukutilat valmiina käyttäjille</h3>
+                        <p class="business-premises-desc" data-i18n="business_premises_sports_desc">Siivoamme kuntosalit, liikuntasalit sekä puku- ja pesutilat sovitulla rytmillä. Siivoussuunnitelmassa huomioidaan eri tilojen käyttöaste ja ruuhka-ajat.</p>
+                        <a class="service-primary-action" href="yhteystiedot.html#yhteydenotto" data-i18n="business_premises_quote">Pyydä tarjous</a>
+                    </div>
+                </article>
+
+                <article class="business-premises-card" aria-labelledby="stadiums-heading">
+                    <img class="business-premises-image" src="images/business-stadiums.webp" width="1200" height="800" loading="lazy" decoding="async" alt="">
+                    <div class="business-premises-copy">
+                        <p class="business-premises-category" data-i18n="business_premises_stadiums_title">Stadionit</p>
+                        <h3 id="stadiums-heading" data-i18n="business_premises_stadiums_headline">Katsomot ja yleisötilat tapahtumien tahdissa</h3>
+                        <p class="business-premises-desc" data-i18n="business_premises_stadiums_desc">Siivoamme katsomot, kulkuväylät ja sovitut yleisötilat. Käynnit suunnitellaan tapahtumakalenterin, yleisömäärän ja seuraavan tilaisuuden aikataulun mukaan.</p>
+                        <a class="service-primary-action" href="yhteystiedot.html#yhteydenotto" data-i18n="business_premises_quote">Pyydä tarjous</a>
+                    </div>
+                </article>
+            </div>
+            <p class="business-premises-image-note" data-i18n="business_premises_image_note">Kuvat havainnollistavat eri tilatyyppejä.</p>
         </section>
 
         <section class="service-scope">
@@ -211,6 +246,6 @@
         </div>
     </footer>
 
-    <script src="script.js?v=business-premises" defer></script>
+    <script src="script.js?v=business-cards" defer></script>
 </body>
 </html>
