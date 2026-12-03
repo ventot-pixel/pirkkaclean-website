@@ -20,7 +20,7 @@
 
 .home-cleaning-page .glass-nav { border-bottom: 0; }
 .home-cleaning-page .clean-text { color: var(--home-blue-deep); }
-.home-cleaning-page .nav-links a[aria-current="page"] { color: var(--home-blue-deep); font-weight: 700; }
+.home-cleaning-page .nav-links a[aria-current="page"] { text-decoration-color: var(--home-blue-deep); font-weight: 700; }
 .home-cleaning-page h1,
 .home-cleaning-page h2,
 .home-cleaning-page h3 { text-wrap: balance; }

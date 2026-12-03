@@ -33,31 +33,11 @@
     border: 0;
 }
 
-.service-page .glass-nav {
-    background: #243238;
-}
-
-.service-page .nav-links a,
-.service-page .lang-toggle {
-    color: #fff;
-}
-
 .service-page .nav-links a[aria-current="page"] {
-    color: var(--service-accent);
-}
-
-.service-page .lang-toggle {
-    border-color: rgba(255, 255, 255, 0.42);
-}
-
-.service-page .menu-toggle {
-    color: #fff;
-}
-
-.service-page .lang-toggle:hover,
-.service-page .lang-toggle:focus-visible {
-    background: #fff;
-    color: #243238;
+    text-decoration: underline;
+    text-decoration-color: var(--service-accent);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.3em;
 }
 
 .service-page .cta-btn {
