@@ -206,7 +206,7 @@
     background: var(--landing-paper);
 }
 
-.business-premises-card:nth-child(even) {
+.business-premises-card:nth-child(odd) {
     grid-template-areas: "copy image";
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
 }
